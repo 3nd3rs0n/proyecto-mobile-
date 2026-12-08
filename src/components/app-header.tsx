@@ -1,6 +1,6 @@
 import { StyleSheet, Text, View } from 'react-native';
 
-import { colors, fontSize } from '../constants/theme';
+import { appBrand, colors, fontSize } from '../constants/theme';
 
 export function AppHeader() {
   const todayLabel = new Intl.DateTimeFormat('es-ES', {
@@ -16,7 +16,7 @@ export function AppHeader() {
           <View style={styles.brandMark}>
             <Text style={styles.brandCheck}>✓</Text>
           </View>
-          <Text style={styles.brandName}>IPSS Eva 2</Text>
+          <Text style={styles.brandName}>{appBrand}</Text>
         </View>
         <View style={styles.saveIndicator}>
           <View style={styles.saveDot} />
