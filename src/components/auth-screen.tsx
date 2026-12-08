@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react';
 import { ActivityIndicator, BackHandler, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { colors, fontSize, radius } from '../constants/theme';
+import { appBrand,colors, fontSize, radius } from '../constants/theme';
+
 import { authTiming } from '../domain/auth-service';
 import type { useAuth } from '../hooks/use-auth';
 
@@ -62,7 +63,7 @@ export function AuthScreen({ auth }: { auth: ReturnType<typeof useAuth> }) {
     <SafeAreaView style={styles.safeArea}>
       <KeyboardAvoidingView style={styles.safeArea} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
         <ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={styles.content}>
-          <Text style={styles.brand}>Ipss Eva 2</Text>
+          <Text style={styles.brand}>{appBrand}</Text>
           <Text style={styles.brand}>✓ paso a paso</Text>
           <Text accessibilityRole="header" style={styles.title}>{registering ? 'Crea tu cuenta.' : 'Vuelve a tu ritmo.'}</Text>
           <Text style={styles.copy}>Tus cuentas y tareas se guardan en este dispositivo.</Text>

@@ -48,3 +48,5 @@ export const cardShadow = {
   shadowOffset: { width: 0, height: 4 },
   elevation: 1,
 } as const;
+
+export const appBrand = 'IPSS App Móvil';
