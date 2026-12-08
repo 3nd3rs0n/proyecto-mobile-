@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { ActivityIndicator, BackHandler, KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { appBrand,colors, fontSize, radius } from '../constants/theme';
+import { appBrand, colors, fontSize, radius } from '../constants/theme';
 
 import { authTiming } from '../domain/auth-service';
 import type { useAuth } from '../hooks/use-auth';

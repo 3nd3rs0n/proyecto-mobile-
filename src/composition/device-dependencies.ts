@@ -41,7 +41,7 @@ const cameraGateway: CameraGateway = {
 const locationGateway: LocationGateway = {
   servicesEnabled: () => Location.hasServicesEnabledAsync(),
   getCurrent: async () =>
-    toCoordinates(await Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.Balanced })),
+    toCoordinates(await Location.getCurrentPositionAsync({ accuracy: Location.Accuracy.High })),
   async getLastKnown() {
     const last = await Location.getLastKnownPositionAsync();
     return last ? toCoordinates(last) : null;

@@ -73,7 +73,7 @@ Pantalla ──► Servicio (decisiones)          ──► Adaptador (traducci�
 | Ubicación aproximada (el usuario desactivó "Ubicación precisa") | La acepta y la muestra con "(aprox.)" |
 | No se pudo obtener la dirección | Guarda la ubicación igual y muestra las coordenadas |
 
-- **Precisión `Balanced`** (~100 m) en vez de la máxima: responde más rápido y gasta menos batería; para saber dónde se creó una tarea es suficiente.
+- **Precisión `High`**: la app pide la ubicación una sola vez, al tocar el botón, así que el gasto de batería es mínimo. En la EVA2 se usaba `Balanced`, pero en la EVA3 los emuladores mostraron que no enciende el GPS: en un emulador, que solo simula GPS, la ubicación nunca llegaba.
 - La dirección se obtiene con el geocodificador **del propio teléfono** (`reverseGeocodeAsync`), sin servicios externos.
 - Al editar una tarea, su ubicación original se conserva: representa dónde se **creó**.
 
