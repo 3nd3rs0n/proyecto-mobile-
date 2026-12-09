@@ -25,7 +25,8 @@ type FakeGps = {
   /** 'never' simula un GPS que no responde. */
   current?: Coordinates | Error | 'never';
   lastKnown?: Coordinates | null;
-  address?: string | null | Error;
+  /** 'never' simula una consulta de dirección que no responde, como sin internet. */
+  address?: string | null | Error | 'never';
 };
 
 function fakeGps({
@@ -46,9 +47,9 @@ function fakeGps({
       calls.getLastKnown += 1;
       return lastKnown;
     },
-    async reverseGeocode() {
-      if (address instanceof Error) throw address;
-      return address;
+    reverseGeocode() {
+      if (address === 'never') return new Promise<string | null>(() => {});
+      return address instanceof Error ? Promise.reject(address) : Promise.resolve(address);
     },
   };
   return { location, calls };
@@ -150,6 +151,14 @@ test('si falla la dirección, guarda la ubicación sin dirección', async () => 
     assert.ok(result.status === 'ok');
     assert.equal(result.value.address, null);
   }
+});
+
+test('si la dirección no responde, guarda la ubicación sin dirección a tiempo', async () => {
+  const { service } = serviceWith({ address: 'never' });
+  const result = await service.getTaskLocation();
+  assert.ok(result.status === 'ok');
+  assert.equal(result.value.latitude, SANTIAGO.latitude);
+  assert.equal(result.value.address, null);
 });
 
 test('valida los límites de latitud y longitud', () => {

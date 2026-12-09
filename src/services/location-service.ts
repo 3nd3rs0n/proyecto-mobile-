@@ -28,7 +28,7 @@ export type LocationServiceDeps = {
 
 /**
  * Si el GPS tarda más de timeoutMs o falla, usa la última ubicación conocida si es reciente.
- * Si falla la dirección, la ubicación se guarda igual con address: null.
+ * Si la dirección falla o no responde en timeoutMs, la ubicación se guarda igual con address: null.
  */
 export interface LocationService {
   getTaskLocation(): Promise<DeviceResult<TaskLocation>>;
@@ -67,8 +67,9 @@ export function createLocationService({
     return lastKnown && now() - lastKnown.timestamp <= LAST_KNOWN_MAX_AGE_MS ? lastKnown : null;
   };
 
+  // Sin internet, la consulta de la dirección puede no responder nunca.
   const readAddress = (coordinates: Coordinates) =>
-    location.reverseGeocode(coordinates).catch(() => null);
+    withTimeout(location.reverseGeocode(coordinates), timeoutMs).catch(() => null);
 
   return {
     async getTaskLocation() {
