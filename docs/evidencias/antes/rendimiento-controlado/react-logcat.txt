@@ -1,0 +1,42 @@
+﻿I/EVA3_RUN(15070): antes-1-START
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 60.804
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 110.134
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 57.999
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 68.760
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 155.186
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 77.925
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 69.792
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 91.948
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 83.034
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 113.391
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 86.823
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 76.800
+I/EVA3_RUN(15178): antes-1-END
+I/EVA3_RUN(15194): antes-2-START
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 116.181
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 151.610
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 102.274
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 161.443
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 87.298
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 93.953
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 83.922
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 77.267
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 71.145
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 80.596
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 61.498
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 93.723
+I/EVA3_RUN(15308): antes-2-END
+I/EVA3_RUN(15341): antes-3-START
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 68.747
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 70.568
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 57.099
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 80.792
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 59.124
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 69.420
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 58.430
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 76.437
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 74.586
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 77.714
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 59.439
+I/ReactNativeJS(14089): [EVA3-REACT antes] update 91.765
+I/EVA3_RUN(15455): antes-3-END

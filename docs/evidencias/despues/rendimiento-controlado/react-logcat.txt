@@ -1,0 +1,42 @@
+﻿I/EVA3_RUN(15846): despues-1-START
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 28.251
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 38.454
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 22.637
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 37.021
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 22.970
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 37.852
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 23.365
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 36.008
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 87.807
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 44.353
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 25.588
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 62.594
+I/EVA3_RUN(15965): despues-1-END
+I/EVA3_RUN(15981): despues-2-START
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 24.585
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 50.277
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 21.128
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 66.059
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 22.881
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 41.716
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 29.945
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 50.748
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 22.294
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 38.737
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 20.622
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 33.655
+I/EVA3_RUN(16095): despues-2-END
+I/EVA3_RUN(16111): despues-3-START
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 23.974
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 34.545
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 38.398
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 49.692
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 22.650
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 41.981
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 26.831
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 41.417
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 21.091
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 38.918
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 27.952
+I/ReactNativeJS(15498): [EVA3-REACT despues] update 40.874
+I/EVA3_RUN(16231): despues-3-END

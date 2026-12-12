@@ -40,13 +40,16 @@ const styles = StyleSheet.create({
   topbar: {
     minHeight: 44,
     flexDirection: 'row',
+    flexWrap: 'wrap',
     alignItems: 'center',
     justifyContent: 'space-between',
+    rowGap: 8,
   },
   brand: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 10,
+    maxWidth: '100%',
   },
   brandMark: {
     width: 40,
@@ -67,6 +70,7 @@ const styles = StyleSheet.create({
     fontWeight: '800',
   },
   brandName: {
+    flexShrink: 1,
     color: colors.text,
     fontSize: 16,
     fontWeight: '700',
@@ -76,6 +80,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 8,
+    maxWidth: '100%',
   },
   saveDot: {
     width: 7,
@@ -84,6 +89,7 @@ const styles = StyleSheet.create({
     backgroundColor: colors.saved,
   },
   saveText: {
+    flexShrink: 1,
     color: colors.textMuted,
     fontSize: fontSize.small,
     fontWeight: '500',

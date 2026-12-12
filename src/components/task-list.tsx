@@ -1,7 +1,10 @@
+import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
 import { colors, fontSize, radius } from '../constants/theme';
-import type { Task } from '../types/task';
+import { selectTasks } from '../domain/task-selectors';
+import type { Task, TaskFilter } from '../types/task';
+import { FilterBar } from './filter-bar';
 import { TaskItem } from './task-item';
 
 type TaskListProps = {
@@ -15,7 +18,44 @@ type TaskListProps = {
   disabled?: boolean;
 };
 
-export function TaskList({
+type FilteredTaskListProps = Omit<TaskListProps, 'totalCount'> & {
+  completedCount: number;
+  pendingCount: number;
+  onClearCompleted: () => void;
+};
+
+export function FilteredTaskList({
+  completedCount,
+  pendingCount,
+  onClearCompleted,
+  ...list
+}: FilteredTaskListProps) {
+  const [filter, setFilter] = useState<TaskFilter>('all');
+
+  return (
+    <>
+      <FilterBar
+        disabled={list.disabled}
+        options={[
+          { id: 'all', label: 'Todas', count: list.tasks.length },
+          { id: 'active', label: 'Pendientes', count: pendingCount },
+          { id: 'completed', label: 'Hechas', count: completedCount },
+        ]}
+        selected={filter}
+        onSelect={setFilter}
+        completedCount={completedCount}
+        onClearCompleted={onClearCompleted}
+      />
+      <TaskList
+        {...list}
+        tasks={selectTasks(list.tasks, filter)}
+        totalCount={list.tasks.length}
+      />
+    </>
+  );
+}
+
+function TaskList({
   tasks,
   totalCount,
   onToggle,

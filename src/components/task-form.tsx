@@ -25,7 +25,7 @@ export function TaskForm({ onSubmit, editingTask = null, onCancelEdit, attachmen
   const files = useTaskAttachments(attachments);
 
   const isEditing = editingTask !== null;
-  const canSubmit = !disabled && !files.savingPhoto && title.trim().length > 0;
+  const canSubmit = !disabled && !files.savingPhoto && !files.locating && title.trim().length > 0;
   const editingId = editingTask?.id;
 
   // Al elegir otra tarea para editar (o al salir de la edición) se cargan sus datos.
@@ -64,6 +64,7 @@ export function TaskForm({ onSubmit, editingTask = null, onCancelEdit, attachmen
   const submitLabel = isEditing ? 'Guardar' : 'Añadir';
   let hint = canSubmit ? 'Listo para añadir' : 'Escribe un título para añadir';
   if (isEditing) hint = canSubmit ? 'Guarda o cancela los cambios' : 'El título no puede quedar vacío';
+  if (files.locating) hint = 'Espera la ubicación o cancela la búsqueda';
 
   return (
     <View style={[styles.card, (focused || isEditing) && styles.cardFocused]}>
