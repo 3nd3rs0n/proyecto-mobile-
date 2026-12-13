@@ -84,9 +84,11 @@ Las instrucciones y comandos actualizados están en [Cómo ejecutar la app](#2-c
 | `task-domain.test.ts`, `task-repository.test.ts` | Operaciones de tareas, persistencia, normalización de datos y respaldos. |
 | `auth.test.ts`, `user-tasks.test.ts` | Cuentas, sesión, aislamiento por usuario e integración con fotografías y ubicaciones. |
 
-Todos están en `tests/`. Las pruebas automatizadas usan almacenamiento y periféricos simulados; no sustituyen la comprobación física de cámara, permisos y GPS en Expo Go. `npm test`: 98 pruebas pasan.
+Todos están en `tests/`. Las pruebas automatizadas usan almacenamiento y periféricos simulados; no sustituyen la comprobación física de cámara, permisos y GPS en Expo Go. `npm test`: 99 pruebas pasan.
 
 Para la comprobación en teléfono: crear dos cuentas, adjuntar una foto y ubicación a una tarea, editarla, reiniciar la app, cambiar de usuario y comprobar que cada cuenta conserve sus datos. Probar también cancelar la captura, denegar permisos y gestionar tareas guardadas sin conexión externa.
+
+Para las pruebas end-to-end en el emulador se agregó **Maestro**: un flujo que registra una cuenta, inicia sesión, crea una tarea, filtra, la completa y comprueba la persistencia al reingresar (`npm run e2e`). El CI (`ci.yml`) corre `typecheck` y las pruebas de Node en cada Pull Request, y `e2e.yml` ejecuta Maestro en Android 11 y 14 de forma manual. Detalle en [docs/eva3/pruebas-e2e.md](docs/eva3/pruebas-e2e.md).
 
 ### Estado final de implementación
 
@@ -97,6 +99,7 @@ Para la comprobación en teléfono: crear dos cuentas, adjuntar una foto y ubica
 - [x] Registro, inicio/cierre de sesión y recuperación de sesión implementados.
 - [x] Datos separados por usuario y compatibilidad con tareas antiguas.
 - [x] Pruebas automatizadas de periféricos, almacenamiento y autenticación incluidas.
+- [x] Pruebas end-to-end con Maestro (registro, login, crear, filtrar y completar) y CI en cada Pull Request.
 - [x] Evaluación enfocada en el dispositivo y los datos locales, sin backend ni APIs externas propias.
 
 ---

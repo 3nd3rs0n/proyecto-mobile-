@@ -71,6 +71,7 @@ export function TaskForm({ onSubmit, editingTask = null, onCancelEdit, attachmen
         <View style={styles.editingBanner}>
           <Text style={styles.editingLabel}>EDITANDO TAREA</Text>
           <Pressable
+            testID="task-cancel"
             accessibilityRole="button"
             accessibilityLabel="Cancelar edición"
             disabled={disabled}
@@ -84,6 +85,7 @@ export function TaskForm({ onSubmit, editingTask = null, onCancelEdit, attachmen
       )}
 
       <TextInput
+        testID="task-title"
         ref={titleRef}
         editable={!disabled}
         accessibilityLabel="Título de la tarea"
@@ -103,6 +105,7 @@ export function TaskForm({ onSubmit, editingTask = null, onCancelEdit, attachmen
       <View style={styles.divider} />
 
       <TextInput
+        testID="task-description"
         ref={descriptionRef}
         editable={!disabled}
         accessibilityLabel="Descripción de la tarea"
@@ -123,6 +126,7 @@ export function TaskForm({ onSubmit, editingTask = null, onCancelEdit, attachmen
       <View style={styles.footer}>
         <Text style={styles.hint}>{hint}</Text>
         <Pressable
+          testID="task-submit"
           accessibilityRole="button"
           accessibilityLabel={isEditing ? 'Guardar cambios' : 'Añadir tarea'}
           accessibilityState={{ disabled: !canSubmit }}

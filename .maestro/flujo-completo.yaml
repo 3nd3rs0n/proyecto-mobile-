@@ -1,0 +1,99 @@
+appId: host.exp.exponent
+---
+- openLink: exp://127.0.0.1:8081
+- runScript:
+    file: scripts/datos-prueba.js
+- runFlow:
+    when:
+      visible: "Continue"
+    commands:
+      - tapOn: "Continue"
+- runFlow:
+    when:
+      visible: "Got it"
+    commands:
+      - tapOn: "Got it"
+- extendedWaitUntil:
+    visible: "Iniciar sesión|Hola, .*"
+    timeout: 120000
+- runFlow:
+    when:
+      visible:
+        id: "session-logout"
+    commands:
+      - tapOn:
+          id: "session-logout"
+      - extendedWaitUntil:
+          visible: "Iniciar sesión"
+          timeout: 60000
+- tapOn:
+    id: "auth-switch"
+- tapOn:
+    id: "auth-name"
+- inputText: "E2E Maestro"
+- tapOn:
+    id: "auth-email"
+- inputText: ${output.email}
+- tapOn:
+    id: "auth-password"
+- inputText: ${output.password}
+- tapOn:
+    id: "auth-confirmation"
+- inputText: ${output.password}
+- hideKeyboard
+- tapOn:
+    id: "auth-submit"
+- extendedWaitUntil:
+    visible: "Cuenta creada. Inicia sesión con tu correo y contraseña."
+    timeout: 60000
+- tapOn:
+    id: "auth-password"
+- inputText: ${output.password}
+- hideKeyboard
+- tapOn:
+    id: "auth-submit"
+- extendedWaitUntil:
+    visible: "Hola, E2E Maestro"
+    timeout: 60000
+- tapOn:
+    id: "task-title"
+- inputText: ${output.taskTitle}
+- tapOn:
+    id: "task-description"
+- inputText: ${output.taskDescription}
+- hideKeyboard
+- tapOn:
+    id: "task-submit"
+- assertVisible: ${output.taskTitle}
+- tapOn:
+    id: "filter-active"
+- assertVisible: ${output.taskTitle}
+- tapOn: "Completar ${output.taskTitle}"
+- tapOn:
+    id: "filter-completed"
+- assertVisible: ${output.taskTitle}
+- tapOn:
+    id: "filter-all"
+- assertVisible: ${output.taskTitle}
+- tapOn:
+    id: "session-logout"
+- extendedWaitUntil:
+    visible: "Iniciar sesión"
+    timeout: 60000
+- tapOn:
+    id: "auth-email"
+- inputText: ${output.email}
+- tapOn:
+    id: "auth-password"
+- inputText: ${output.password}
+- hideKeyboard
+- tapOn:
+    id: "auth-submit"
+- extendedWaitUntil:
+    visible: "Hola, E2E Maestro"
+    timeout: 60000
+- scrollUntilVisible:
+    element:
+      text: ${output.taskTitle}
+    direction: DOWN
+- assertVisible: ${output.taskTitle}

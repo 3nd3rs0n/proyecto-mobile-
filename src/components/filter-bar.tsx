@@ -30,6 +30,7 @@ export function FilterBar({
           return (
             <Pressable
               key={option.id}
+              testID={`filter-${option.id}`}
               accessibilityRole="button"
               accessibilityState={{ selected: isSelected, disabled }}
               disabled={disabled}
@@ -49,6 +50,7 @@ export function FilterBar({
 
       {completedCount > 0 && (
         <Pressable
+          testID="filter-clear"
           accessibilityRole="button"
           disabled={disabled}
           accessibilityState={{ disabled }}

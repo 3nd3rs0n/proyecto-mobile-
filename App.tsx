@@ -142,7 +142,7 @@ function TasksScreen({ user, onLogout, authError }: { user: User; onLogout: () =
 
             <View style={styles.sessionBar}>
               <Text style={styles.sessionName}>Hola, {user.name}</Text>
-              <Pressable accessibilityRole="button" disabled={busy || leaving} style={styles.sessionButton} onPress={() => void logout()}>
+              <Pressable testID="session-logout" accessibilityRole="button" disabled={busy || leaving} style={styles.sessionButton} onPress={() => void logout()}>
                 <Text style={styles.sessionAction}>{leaving ? 'Cerrando sesión…' : 'Cerrar sesión'}</Text>
               </Pressable>
             </View>
