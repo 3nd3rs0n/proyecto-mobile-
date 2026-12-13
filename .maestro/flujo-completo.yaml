@@ -37,6 +37,11 @@ appId: host.exp.exponent
 - tapOn:
     id: "auth-password"
 - inputText: ${output.password}
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: "auth-confirmation"
+    direction: DOWN
 - tapOn:
     id: "auth-confirmation"
 - inputText: ${output.password}
@@ -58,23 +63,64 @@ appId: host.exp.exponent
 - tapOn:
     id: "task-title"
 - inputText: ${output.taskTitle}
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: "task-description"
+    direction: DOWN
 - tapOn:
     id: "task-description"
 - inputText: ${output.taskDescription}
 - hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: "task-submit"
+    direction: DOWN
 - tapOn:
     id: "task-submit"
+- scrollUntilVisible:
+    element:
+      text: ${output.taskTitle}
+    direction: DOWN
 - assertVisible: ${output.taskTitle}
+- scrollUntilVisible:
+    element:
+      id: "filter-active"
+    direction: UP
 - tapOn:
     id: "filter-active"
+- scrollUntilVisible:
+    element:
+      text: ${output.taskTitle}
+    direction: DOWN
 - assertVisible: ${output.taskTitle}
 - tapOn: "Completar ${output.taskTitle}"
+- scrollUntilVisible:
+    element:
+      id: "filter-completed"
+    direction: UP
 - tapOn:
     id: "filter-completed"
+- scrollUntilVisible:
+    element:
+      text: ${output.taskTitle}
+    direction: DOWN
 - assertVisible: ${output.taskTitle}
+- scrollUntilVisible:
+    element:
+      id: "filter-all"
+    direction: UP
 - tapOn:
     id: "filter-all"
+- scrollUntilVisible:
+    element:
+      text: ${output.taskTitle}
+    direction: DOWN
 - assertVisible: ${output.taskTitle}
+- scrollUntilVisible:
+    element:
+      id: "session-logout"
+    direction: UP
 - tapOn:
     id: "session-logout"
 - extendedWaitUntil:

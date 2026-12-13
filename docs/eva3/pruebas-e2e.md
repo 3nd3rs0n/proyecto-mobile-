@@ -27,14 +27,14 @@ Los selectores usan `testID` estables (`auth-email`, `auth-password`, `auth-subm
 
 - Android Studio con un AVD encendido (ver la guía de emuladores de la EVA3).
 - Expo Go instalado en el emulador y el proyecto abierto con `npx expo start`.
-- Maestro CLI: `curl -Ls "https://get.maestro.mobile.dev" | bash` (macOS/Linux/WSL). En Windows se usa WSL.
+- Maestro CLI en Windows: descargar `maestro.zip` de las releases de GitHub, extraerlo en `C:\maestro` y agregar `C:\maestro\bin` al `PATH` (requiere Java 17+). En macOS/Linux: `curl -Ls "https://get.maestro.mobile.dev" | bash`.
 - `adb` disponible (incluido en el SDK de Android).
 
 ### Ejecutar en local
 
 ```powershell
 # 1. Encender un AVD
-emulator -avd EVA3_API30_Pixel4
+emulator -avd E2E_API34_Pixel6
 
 # 2. En otra terminal, abrir Expo y cargar la app en el emulador
 npx expo start --android
@@ -52,10 +52,21 @@ npm run e2e
 
 `e2e.yml` se ejecuta a mano (`workflow_dispatch`) y levanta la matriz **API 30 y API 34** con el emulador de GitHub Actions, inicia Expo, instala Expo Go y corre Maestro. Se deja manual para no bloquear los PR mientras el emulador en la nube se estabiliza; cuando funcione, se le puede agregar `pull_request:`.
 
-### Estado
+### Resultado de la ejecución real
 
-- Los flujos y el CI están escritos y la app sigue estable (typecheck y 99 pruebas de Node en verde).
-- **No se pudieron ejecutar en esta PC** porque no tiene Android Studio, SDK, Java ni emulador (`ANDROID_HOME` vacío y `emulator -list-avds` vacío). Una vez instalado el AVD, `npm run e2e` corre el flujo completo.
+Ejecutado en Windows con JDK 17 (Temurin), Android SDK, un AVD **Pixel 6 / Android 14 (API 34)** y **Maestro 2.13.0**. El flujo completo pasó:
+
+- Registro de una cuenta nueva e inicio de sesión.
+- Creación de una tarea con título y descripción.
+- Filtros **Pendientes**, **Hechas** y **Todas**.
+- Completar la tarea y ver el progreso en 100%.
+- Cierre de sesión, reingreso y comprobación de que la tarea sigue guardada.
+
+La app quedó estable: `npm run typecheck` y 99/99 pruebas de Node en verde.
+
+![Resultado del flujo E2E en el emulador](../evidencias/e2e/resultado.png)
+
+Para repetirlo: arrancar el AVD, `npx expo start --android`, `adb reverse tcp:8081 tcp:8081` y `npm run e2e`.
 
 ### Si se exige Appium
 
