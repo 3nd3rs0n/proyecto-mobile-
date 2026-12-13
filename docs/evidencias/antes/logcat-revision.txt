@@ -1,0 +1,248 @@
+﻿
+12-11 20:56:41.349   702  1566 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=299, [ Capabilities: 
+INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 RequestorPkg: 
+host.exp.exponent UnderlyingNetworks: Null] ]
+12-11 20:56:41.351   702  1566 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=299, [ 
+Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10230 RequestorUid: 10230 
+RequestorPkg: host.exp.exponent UnderlyingNetworks: Null] ]
+12-11 20:56:41.821 14020 14028 I st.exp.exponent: Background young concurrent mark compact GC freed 13MB AllocSpace 
+bytes, 15(592KB) LOS objects, 46% free, 18MB/34MB, paused 1.972ms,393.540ms total 497.133ms
+12-11 20:56:41.895   389   389 D AndroidRuntime: Shutting down VM
+12-11 20:56:43.011 14020   404 I ReactNativeJS: Running "main" with {"rootTag":31,"initialProps":{"exp":{"shell":false,
+"manifestString":"{\"id\":\"a246613c-9751-4e97-aaed-d574fb14282c\",\"createdAt\":\"2026-12-11T23:56:39.181Z\",\"runtime
+Version\":\"exposdk:58.0.0\",\"launchAsset\":{\"key\":\"bundle\",\"contentType\":\"application\\/javascript\",\"url\":\
+"http:\\/\\/127.0.0.1:8081\\/index.ts.bundle?platform=android&dev=true&hot=false&lazy=true&transform.engine=hermes&tran
+sform.bytecode=1&transform.routerRoot=app&unstable_transformProfile=hermes-stable\"},\"assets\":[],\"metadata\":{},\"ex
+tra\":{\"eas\":{},\"expoClient\":{\"name\":\"Paso a paso\",\"slug\":\"todo-list-mobile\",\"version\":\"1.0.0\",\"orient
+ation\":\"portrait\",\"userInterfaceStyle\":\"light\",\"ios\":{\"bundleIdentifier\":\"com.example.todolist\",\"supports
+Tablet\":true},\"android\":{\"package\":\"com.example.todolist\",\"permissions\":[\"android.permission.ACCESS_COARSE_LO
+CATION\",\"android.permission.ACCESS_FINE_LOCATION\"]},\"plugins\":[\"expo-secure-store\",[\"expo-image-picker\",{\"cam
+eraPermission\":\"Paso a paso usa la cámara para que puedas adjuntar una foto a tus 
+tareas.\",\"photosPermission\":\"Paso a paso accede a tus fotos para que puedas adjuntar una imagen a tus 
+tareas.\",\"microphonePermission\":false}],[\"expo-location\",{\"locationWhenInUsePermission\":\"Paso a paso usa tu 
+ubicación solo al crear una tarea, para registrar dónde la creaste.\"}]],\"_internal\":{\"isDebug\":false,\"projectRoot
+\":\"C:\\\\Users\\\\diego\\\\OneDrive\\\\Escritorio\\\\eva3\\\\proyecto-mobile-\",\"dynamicConfigPath\":{},\"staticConf
+igPath\":\"C:\\\\Users\\\\diego\\\\OneDrive\\\\Escritorio\\\\eva3\\\\proyecto-mobile-\\\\app.json\",\"packageJsonPath\"
+:\"C:\\\\Users\\\\diego\\\\OneDrive\\\\Escritorio\\\\eva3\\\\proyecto-mobile-\\\\package.json\",\"pluginHistory\":{\"ex
+po-secure-store\":{\"name\":\"expo-secure-store\",\"version\":\"58.0.3\"},\"expo-image-picker\":{\"name\":\"expo-image-
+picker\",\"version\":\"58.0.10\"},\"expo-location\":{\"name\":\"expo-location\",\"version\":\"58.0.22\"}}},\"sdkVersion
+\":\"58.0.0\",\"platforms\":[\"ios\",\"android\",\"web\"],\"hostUri\":\"127.0.0.1:8081\"},\"expoGo\":{\"debuggerHost\":
+\"127.0.0.1:8081\",\"developer\":{\"tool\":\"expo-cli\",\"projectRoot\":\"C:\\\\Users\\\\diego\\\\OneDrive\\\\Escritori
+o\\\\eva3\\\\proyecto-mobile-\"},\"packagerOpts\":{\"dev\":true},\"mainModuleName\":\"index.ts\"},\"scopeKey\":\"@anony
+mous\\/todo-list-mobile-c2e937a6-6e24-4816-9402-e4858561dd57\"},\"isVerified\":true}"}},"fabric":true}
+12-11 20:56:43.467   702  1728 D CoreBackPreview: Window{8c09b0d u0 
+host.exp.exponent/host.exp.exponent.experience.ExperienceActivity}: Setting back callback 
+OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@53572f, mPriority=0, 
+mIsAnimationCallback=false, mOverrideBehavior=0}
+12-11 20:56:43.525   702  1728 D WindowManager: setClientSurface 
+Surface(name=VRI-host.exp.exponent/host.exp.exponent.experience.ExperienceActivity#522)/@0x566a13c for 8c09b0d 
+host.exp.exponent/host.exp.exponent.experience.ExperienceActivity
+12-11 20:56:43.714   702  1061 I ImeTracker: host.exp.exponent:8ff59e4f: onRequestHide at ORIGIN_SERVER reason 
+HIDE_UNSPECIFIED_WINDOW fromUser false userId 0 displayId 0
+12-11 20:56:43.734  2458  2458 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1532 
+onStartInput(EditorInfo{EditorInfo{packageName=host.exp.exponent, inputType=0, inputTypeString=NULL, 
+enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, 
+actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, 
+fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-11 20:56:43.749 14020 14020 I ImeTracker: host.exp.exponent:8ff59e4f: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 20:56:43.762   702  1728 W PackageConfigPersister: App-specific configuration not found for packageName: 
+host.exp.exponent and userId: 0
+12-11 20:56:49.244   702  1061 I ImeTracker: host.exp.exponent:9a6974ca: onRequestHide at ORIGIN_SERVER reason 
+HIDE_UNSPECIFIED_WINDOW fromUser false userId 0 displayId 0
+12-11 20:56:49.250 14020 14020 I ImeTracker: host.exp.exponent:9a6974ca: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 20:56:49.304  2458  2458 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1532 
+onStartInput(EditorInfo{EditorInfo{packageName=host.exp.exponent, inputType=0, inputTypeString=NULL, 
+enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, 
+actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, 
+fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-11 20:56:49.313   702  1666 W PackageConfigPersister: App-specific configuration not found for packageName: 
+host.exp.exponent and userId: 0
+12-11 20:56:50.101   764   764 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-11 20:56:50.121   764   764 I AndroidRuntime: Using default boot image
+12-11 20:56:50.121   764   764 I AndroidRuntime: Leaving lock profiling enabled
+12-11 20:56:51.156   764   764 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-11 20:56:52.288   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@9c06a; boundsInParent: Rect(0, 0 - 105, 105); boundsInScreen: 
+Rect(63, 63 - 168, -2127); boundsInWindow: Rect(63, 63 - 168, -2127); packageName: host.exp.exponent; className: 
+android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; 
+tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; 
+focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; 
+enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: 
+false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: 
+ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: 
+ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-11 20:56:52.290   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@9c7ec; boundsInParent: Rect(0, 0 - 485, 100); boundsInScreen: 
+Rect(194, 63 - 679, -2130); boundsInWindow: Rect(194, 63 - 679, -2130); packageName: host.exp.exponent; className: 
+android.widget.TextView; text: IPSS App Móvil; error: null; maxTextLength: -1; stateDescription: null; 
+contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: 
+false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; 
+contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; 
+importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, 
+AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, 
+AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: 
+ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: 
+ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-11 20:56:52.291   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@9cbad; boundsInParent: Rect(0, 0 - 19, 18); boundsInScreen: Rect(679, 
+63 - 698, -2171); boundsInWindow: Rect(679, 63 - 698, -2171); packageName: host.exp.exponent; className: 
+android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; 
+tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; 
+focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; 
+enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: 
+false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: 
+ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: 
+ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-11 20:56:52.293   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@9cf6e; boundsInParent: Rect(0, 0 - 610, 85); boundsInScreen: 
+Rect(718, 63 - 1080, -2137); boundsInWindow: Rect(718, 63 - 1080, -2137); packageName: host.exp.exponent; className: 
+android.widget.TextView; text: Guardado automático; error: null; maxTextLength: -1; stateDescription: null; 
+contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: 
+false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; 
+contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; 
+importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, 
+AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, 
+AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: 
+ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: 
+ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-11 20:56:52.294   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@9d32f; boundsInParent: Rect(0, 0 - 954, 85); boundsInScreen: Rect(63, 
+63 - 1017, -1931); boundsInWindow: Rect(63, 63 - 1017, -1931); packageName: host.exp.exponent; className: 
+android.widget.TextView; text: Viernes, 11 De Diciembre; error: null; maxTextLength: -1; stateDescription: null; 
+contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: 
+false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; 
+contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; 
+importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, 
+AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, 
+AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: 
+ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: 
+ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-11 20:56:52.295   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@9d6f0; boundsInParent: Rect(0, 0 - 954, 308); boundsInScreen: 
+Rect(63, 63 - 1017, -1592); boundsInWindow: Rect(63, 63 - 1017, -1592); packageName: host.exp.exponent; className: 
+android.widget.TextView; text: Lo que toca,
+12-11 20:56:52.296   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@9dab1; boundsInParent: Rect(0, 0 - 814, 273); boundsInScreen: 
+Rect(63, 63 - 877, -1287); boundsInWindow: Rect(63, 63 - 877, -1287); packageName: host.exp.exponent; className: 
+android.widget.TextView; text: Un paso a la vez. Haz espacio para lo que importa.; error: null; maxTextLength: -1; 
+stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; 
+uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; 
+longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; 
+granularScrollingSupported: false; importantForAccessibility: true; visible: false; actions: [AccessibilityAction: 
+ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: 
+ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, 
+AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, 
+AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-11 20:56:52.298   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@9de72; boundsInParent: Rect(0, 0 - 394, 92); boundsInScreen: Rect(63, 
+63 - 457, -1121); boundsInWindow: Rect(63, 63 - 457, -1121); packageName: host.exp.exponent; className: 
+android.widget.TextView; text: Hola, Diego2; error: null; maxTextLength: -1; stateDescription: null; 
+contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: 
+false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; 
+contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; 
+importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, 
+AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, 
+AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: 
+ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: 
+ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-11 20:56:52.299   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@9e233; boundsInParent: Rect(0, 0 - 479, 115); boundsInScreen: 
+Rect(538, 63 - 1017, -1109); boundsInWindow: Rect(538, 63 - 1017, -1109); packageName: host.exp.exponent; className: 
+android.widget.Button; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: Cerrar 
+sesión; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: 
+false; focusable: true; focused: false; selected: false; clickable: true; longClickable: false; contextClickable: 
+false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; 
+importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, 
+AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: 
+ACTION_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: 
+ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-11 20:56:52.300   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@9f8b9; boundsInParent: Rect(0, 0 - 954, 419); boundsInScreen: 
+Rect(63, 63 - 1017, -648); boundsInWindow: Rect(63, 63 - 1017, -648); packageName: host.exp.exponent; className: 
+android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; 
+tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; 
+focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; 
+enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: 
+false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: 
+ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: 
+ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-11 20:56:52.302   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@a16c1; boundsInParent: Rect(0, 0 - 707, 78); boundsInScreen: Rect(63, 
+63 - 770, -481); boundsInWindow: Rect(63, 63 - 770, -481); packageName: host.exp.exponent; className: 
+android.widget.TextView; text: TU DÍA, A TU MANERA; error: null; maxTextLength: -1; stateDescription: null; 
+contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: 
+false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; 
+contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; 
+importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, 
+AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, 
+AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: 
+ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: 
+ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-11 20:56:52.304   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@a1a82; boundsInParent: Rect(0, 0 - 707, 127); boundsInScreen: 
+Rect(63, 63 - 770, -339); boundsInWindow: Rect(63, 63 - 770, -339); packageName: host.exp.exponent; className: 
+android.widget.TextView; text: Mis tareas; error: null; maxTextLength: -1; stateDescription: null; contentDescription: 
+null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; 
+focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; 
+enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: true; 
+visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - 
+null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY 
+- null, AccessibilityAction: ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION 
+- null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-11 20:56:52.306   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@a1e43; boundsInParent: Rect(0, 0 - 433, 127); boundsInScreen: 
+Rect(802, 63 - 1080, -338); boundsInWindow: Rect(802, 63 - 1080, -338); packageName: host.exp.exponent; className: 
+android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; 
+tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; 
+focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; 
+enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: 
+false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: 
+ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: 
+ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-11 20:56:52.307   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@a2204; boundsInParent: Rect(0, 0 - 365, 85); boundsInScreen: 
+Rect(836, 63 - 1080, -359); boundsInWindow: Rect(836, 63 - 1080, -359); packageName: host.exp.exponent; className: 
+android.widget.TextView; text: 2 pendientes; error: null; maxTextLength: -1; stateDescription: null; 
+contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: 
+false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; 
+contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; 
+importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, 
+AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, 
+AccessibilityAction: ACTION_NEXT_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: 
+ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY - null, AccessibilityAction: ACTION_SET_SELECTION - null, AccessibilityAction: 
+ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-11 20:56:52.312   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@a2986; boundsInParent: Rect(0, 0 - 908, 150); boundsInScreen: 
+Rect(86, 63 - 994, -123); boundsInWindow: Rect(86, 63 - 994, -123); packageName: host.exp.exponent; className: 
+android.widget.EditText; text: ¿Qué necesitas hacer?; error: null; maxTextLength: 120; stateDescription: null; 
+contentDescription: Título de la tarea; tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; 
+checkable: false; checked: false; focusable: true; focused: false; selected: false; clickable: true; longClickable: 
+true; contextClickable: false; enabled: true; password: false; scrollable: false; granularScrollingSupported: false; 
+importantForAccessibility: true; visible: false; actions: [AccessibilityAction: ACTION_FOCUS - null, 
+AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: 
+ACTION_CLICK - null, AccessibilityAction: ACTION_LONG_CLICK - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - 
+null, AccessibilityAction: ACTION_SET_TEXT - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; 
+isTextSelectable: false
+12-11 20:56:52.318   764   764 I AccessibilityNodeInfoDumper: Skipping invisible child: 
+android.view.accessibility.AccessibilityNodeInfo@a2d47; boundsInParent: Rect(0, 0 - 854, 2); boundsInScreen: Rect(113, 
+63 - 967, -120); boundsInWindow: Rect(113, 63 - 967, -120); packageName: host.exp.exponent; className: 
+android.view.ViewGroup; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; 
+tooltipText: null; containerTitle: null; viewIdResName: null; uniqueId: null; checkable: false; checked: false; 
+focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; 
+enabled: true; password: false; scrollable: false; granularScrollingSupported: false; importantForAccessibility: 
+false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: 
+ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: 
+ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+12-11 20:56:52.418   764   764 D AndroidRuntime: Shutting down VM
+12-11 20:56:53.783  2640  2640 I adbd    : adbd service requested 'shell,v2,TERM=dumb:export ANDROID_LOG_TAGS=''; exec 
+logcat '-d' '-t' '1500' '-s' 'AndroidRuntime:E' 'ReactNativeJS:W''
+12-11 20:57:02.177 14020 14020 W InputJankTracker: Input Jank Detected [frameTime:6147716000000] 
+(InputConsumer[608dd24 host.exp.exponent/host.exp.exponent.experience.ExperienceActivity]): Processed 1 frame(s), 
+detected 1 jank frame(s). Current gesture jank: 1/6
+12-11 20:57:02.178 14020 14020 W InputJankTracker: Input Jank Detection (InputConsumer[608dd24 
+host.exp.exponent/host.exp.exponent.experience.ExperienceActivity]): Gesture ended for device -1. Last Frame Jank: 
+1/1. Gesture Jank rate: 1/6 (16.7%). Device -1 Overall Jank rate: 1/6 (16.7%)
+12-11 20:57:04.262 14020 14028 I st.exp.exponent: NativeAlloc concurrent mark compact GC freed 11MB AllocSpace bytes, 
+13(464KB) LOS objects, 49% free, 18MB/37MB, paused 1.674ms,114.353ms total 269.191ms
+
+

@@ -3,14 +3,13 @@ import { useEffect, useRef, useState } from 'react';
 import { createTaskSession } from '../repositories/user-task-repository';
 import { authTiming } from '../domain/auth-service';
 import type { TaskIdFactory } from '../domain/task-operations';
-import { selectTasks, summarizeTasks } from '../domain/task-selectors';
+import { summarizeTasks } from '../domain/task-selectors';
 import type { TaskRepository } from '../repositories/task-repository';
-import type { Task, TaskFilter, TaskInput } from '../types/task';
+import type { Task, TaskInput } from '../types/task';
 
 /** El contenedor usa key=user.id: cada montaje tiene su propia sesión. */
 export function useTasks(repository: TaskRepository, createId: TaskIdFactory, userId: string) {
   const [tasks, setTasks] = useState<Task[]>([]);
-  const [filter, setFilter] = useState<TaskFilter>('all');
   const [ready, setReady] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
@@ -62,9 +61,6 @@ export function useTasks(repository: TaskRepository, createId: TaskIdFactory, us
 
   return {
     tasks, ready, busy, error,
-    visibleTasks: selectTasks(tasks, filter),
-    filter,
-    setFilter,
     ...summarizeTasks(tasks),
     retry: () => perform((session) => session.load()),
     addTask: (input: TaskInput) => perform((session) => session.add(input)),

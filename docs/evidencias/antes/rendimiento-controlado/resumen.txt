@@ -1,0 +1,11 @@
+EVA3 - Rendimiento controlado - antes
+Mismas dos tareas y estados; seis ciclos Hechas > Todas por tanda.
+React Profiler actualDuration (ms) | Android dumpsys gfxinfo (ms)
+
+Tanda  React commits  Mediana React   Cuadros  p50 Android  p95 Android
+1      12             80.480          12       34           34
+2      12             90.511          12       34           53
+3      12             69.994          12       19           36
+
+Mediana por tanda de React: 80.480 ms
+Medianas de percentiles Android: p50 34 ms; p95 36 ms

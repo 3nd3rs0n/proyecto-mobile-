@@ -1,0 +1,11 @@
+﻿font_scale: 1.0
+Todas: 150 2216
+Hechas: 604 2216
+Marcar Descansar como pendiente
+Descansar
+Ver en el mapa dónde se creó Descansar
+Editar Descansar
+Completar Trabajo
+Trabajo
+Ver en el mapa dónde se creó Trabajo
+Editar Trabajo

@@ -5,16 +5,15 @@ import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
 
 import { AppHeader } from './src/components/app-header';
 import { AuthScreen } from './src/components/auth-screen';
-import { FilterBar } from './src/components/filter-bar';
 import { ProgressCard } from './src/components/progress-card';
 import { TaskForm } from './src/components/task-form';
-import { TaskList } from './src/components/task-list';
+import { FilteredTaskList } from './src/components/task-list';
 import { createTaskId, taskAttachments, taskRepositoryFor, legacyTaskMigration } from './src/composition/task-dependencies';
 import { colors, fontSize, radius } from './src/constants/theme';
 import { useTasks } from './src/hooks/use-tasks';
 import { useAuth } from './src/hooks/use-auth';
 import { authTiming, type User } from './src/domain/auth-service';
-import type { TaskFilter, TaskInput } from './src/types/task';
+import type { TaskInput } from './src/types/task';
 
 export default function App() {
   const auth = useAuth();
@@ -36,9 +35,6 @@ function TasksScreen({ user, onLogout, authError }: { user: User; onLogout: () =
   const taskRepository = useMemo(() => taskRepositoryFor(user.id), [user.id]);
   const {
     tasks,
-    visibleTasks,
-    filter,
-    setFilter,
     completedCount,
     pendingCount,
     completionPercent,
@@ -120,12 +116,6 @@ function TasksScreen({ user, onLogout, authError }: { user: User; onLogout: () =
     await Promise.all(photos.map((uri) => taskAttachments.photoStorage.remove(uri)));
   };
 
-  const filters: { id: TaskFilter; label: string; count: number }[] = [
-    { id: 'all', label: 'Todas', count: tasks.length },
-    { id: 'active', label: 'Pendientes', count: pendingCount },
-    { id: 'completed', label: 'Hechas', count: completedCount },
-  ];
-
   return (
       <SafeAreaView style={styles.safeArea}>
         <KeyboardAvoidingView
@@ -182,7 +172,7 @@ function TasksScreen({ user, onLogout, authError }: { user: User; onLogout: () =
               }}
             >
               <View style={styles.sectionHeading}>
-                <View>
+                <View style={styles.sectionHeadingCopy}>
                   <Text style={styles.sectionKicker}>TU DÍA, A TU MANERA</Text>
                   <Text style={styles.sectionTitle}>Mis tareas</Text>
                 </View>
@@ -207,19 +197,12 @@ function TasksScreen({ user, onLogout, authError }: { user: User; onLogout: () =
                 />
               </View>
 
-              <FilterBar
+              <FilteredTaskList
                 disabled={busy || leaving}
-                options={filters}
-                selected={filter}
-                onSelect={setFilter}
+                tasks={tasks}
                 completedCount={completedCount}
+                pendingCount={pendingCount}
                 onClearCompleted={clearDone}
-              />
-
-              <TaskList
-                disabled={busy || leaving}
-                tasks={visibleTasks}
-                totalCount={tasks.length}
                 onToggle={toggleTask}
                 onDelete={removeTask}
                 onEdit={startEditing}
@@ -268,10 +251,14 @@ const styles = StyleSheet.create({
   },
   sectionHeading: {
     flexDirection: 'row',
+    flexWrap: 'wrap',
     alignItems: 'flex-end',
     justifyContent: 'space-between',
     gap: 12,
     marginBottom: 16,
+  },
+  sectionHeadingCopy: {
+    maxWidth: '100%',
   },
   sectionKicker: {
     marginBottom: 6,
@@ -287,6 +274,7 @@ const styles = StyleSheet.create({
     letterSpacing: -0.7,
   },
   pendingBadge: {
+    maxWidth: '100%',
     paddingHorizontal: 12,
     paddingVertical: 7,
     borderWidth: 1,

@@ -1,0 +1,23 @@
+﻿--------- beginning of main
+12-11 20:21:48.455 14020 14152 W ReactNativeJS: Cannot connect to Expo CLI.
+12-11 20:21:48.455 14020 14152 W ReactNativeJS: 
+12-11 20:21:48.455 14020 14152 W ReactNativeJS: Try the following to fix the issue:
+12-11 20:21:48.455 14020 14152 W ReactNativeJS: - Ensure that Expo dev server is running and available on the same network
+12-11 20:21:48.455 14020 14152 W ReactNativeJS: - Ensure that your device/emulator is connected to your machine and has USB debugging enabled - run 'adb devices' to see a list of connected devices
+12-11 20:21:48.455 14020 14152 W ReactNativeJS: - If you're on a physical device connected to the same machine, run 'adb reverse tcp:8081 tcp:8081' to forward requests from your device
+12-11 20:21:48.455 14020 14152 W ReactNativeJS: 
+12-11 20:21:48.455 14020 14152 W ReactNativeJS: URL: 192.168.2.70:8081
+12-11 20:21:48.455 14020 14152 W ReactNativeJS: 
+12-11 20:21:48.455 14020 14152 W ReactNativeJS: Error: undefined
+12-11 20:48:15.044 14020 26091 W ReactNativeJS: Cannot connect to Expo CLI.
+12-11 20:48:15.044 14020 26091 W ReactNativeJS: 
+12-11 20:48:15.044 14020 26091 W ReactNativeJS: Try the following to fix the issue:
+12-11 20:48:15.044 14020 26091 W ReactNativeJS: - Ensure that Expo dev server is running and available on the same network
+12-11 20:48:15.044 14020 26091 W ReactNativeJS: - Ensure that your device/emulator is connected to your machine and has USB debugging enabled - run 'adb devices' to see a list of connected devices
+12-11 20:48:15.044 14020 26091 W ReactNativeJS: - If you're on a physical device connected to the same machine, run 'adb reverse tcp:8081 tcp:8081' to forward requests from your device
+12-11 20:48:15.044 14020 26091 W ReactNativeJS: 
+12-11 20:48:15.044 14020 26091 W ReactNativeJS: URL: 192.168.2.70:8081
+12-11 20:48:15.044 14020 26091 W ReactNativeJS: 
+12-11 20:48:15.044 14020 26091 W ReactNativeJS: Error: undefined
+12-11 20:57:02.177 14020 14020 W InputJankTracker: Input Jank Detected [frameTime:6147716000000] (InputConsumer[608dd24 host.exp.exponent/host.exp.exponent.experience.ExperienceActivity]): Processed 1 frame(s), detected 1 jank frame(s). Current gesture jank: 1/6
+12-11 20:57:02.178 14020 14020 W InputJankTracker: Input Jank Detection (InputConsumer[608dd24 host.exp.exponent/host.exp.exponent.experience.ExperienceActivity]): Gesture ended for device -1. Last Frame Jank: 1/1. Gesture Jank rate: 1/6 (16.7%). Device -1 Overall Jank rate: 1/6 (16.7%)
